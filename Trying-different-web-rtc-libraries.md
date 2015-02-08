@@ -3,7 +3,7 @@
 After researching upon SimpleWeb-RTC https://simplewebrtc.com/ it was found that there were issues trying to set up peer to peer connection even after using the sandbox provided by the SimpleWeb-RTC.SimpleWeb-RTC provides the sandbox server for development and testing purpose.But when the following code was tried using there sandbox server the connection couldn't be setup.
 The javascript file 
 
-var room = "hhhhhhh"
+    var room = "hhhhhhh"
             // create our webrtc connection
             var webrtc = new SimpleWebRTC({
                 // the id/element dom element that will hold "our" video
