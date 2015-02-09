@@ -4,8 +4,8 @@
 3. `npm install -g bower`
 4. `npm install -g grunt-cli`
 5. `npm install --save-dev grunt-wiredep`
-if grunt command not found, then try: `export PATH="/usr/local/share/npm/bin:$PATH"`
 6. `grunt wiredep`
+if grunt command not found, then try: `export PATH="/usr/local/share/npm/bin:$PATH"`
 7. go to the app directory and type `grunt serve`
 
 
