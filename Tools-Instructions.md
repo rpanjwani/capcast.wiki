@@ -2,6 +2,8 @@
 1. install nodejs
 2. `npm install -g yo`
 3. `npm install -g generator-webapp`
+4. `npm install -g bower`
+5. `npm install -g grunt-cli`
 4. go to the app directory and type `grunt serve`
 
 
