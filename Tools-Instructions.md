@@ -1,7 +1,7 @@
 #### getting the front-end running:
 1. install nodejs
 2. `npm install -g yo`
-3. npm install -g generator-webapp
+3. `npm install -g generator-webapp
 4. go to the app directory and type grunt serve
 
 
