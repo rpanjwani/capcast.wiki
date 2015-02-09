@@ -3,7 +3,7 @@
 2. `npm install -g yo`
 3. `npm install -g bower`
 4. `npm install -g grunt-cli`
-5. `npm install --save-dev grunt-wiredep
+5. `npm install --save-dev grunt-wiredep`
 6. `grunt wiredep`
 7. go to the app directory and type `grunt serve`
 
