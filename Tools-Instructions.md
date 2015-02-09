@@ -1,4 +1,5 @@
 #### getting the front-end running:
+Go to the capcast directory and do the following:
 1. install nodejs
 2. `npm install -g yo`
 3. `npm install -g bower`
@@ -7,7 +8,7 @@
 6. `grunt wiredep`
 if grunt command not found, then try: `export PATH="/usr/local/share/npm/bin:$PATH"` then try
 `npm install grunt --save-dev`
-7. go to the app directory and type `grunt serve`
+7. `grunt serve`
 
 
 #### Using Websockets for signalling (using websocket-over-nodejs library):
