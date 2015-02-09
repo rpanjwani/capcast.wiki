@@ -5,11 +5,13 @@ Go to the capcast directory and do the following:
 2. `npm install -g yo`
 3. `npm install -g bower`
 4. `npm install -g grunt-cli`
-5. `npm install --save-dev grunt-wiredep`
-6. `grunt wiredep`
-if grunt command not found, then try: `export PATH="/usr/local/share/npm/bin:$PATH"` then try
-`npm install grunt --save-dev`
-7. `grunt serve`
+5. `bower install`
+6. `grunt serve`
+if grunt command not found, then try: 
+1. `export PATH="/usr/local/share/npm/bin:$PATH"` then try
+2. `npm install grunt --save-dev`
+3. `grunt wiredep`
+4. `grunt serve`
 
 
 #### Using Websockets for signalling (using websocket-over-nodejs library):
