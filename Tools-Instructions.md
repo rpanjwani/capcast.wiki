@@ -1,11 +1,11 @@
-# getting the front-end running:
+### getting the front-end running:
 1. install nodejs
 2. npm install -g yo
 3. npm install -g generator-webapp
 4. go to the app directory and type grunt serve
 
 
-# Using Websockets for signalling (using websocket-over-nodejs library):
+### Using Websockets for signalling (using websocket-over-nodejs library):
 
 1. npm install websocket-over-nodejs
 2. npm install node-static
