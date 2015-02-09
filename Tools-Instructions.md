@@ -7,7 +7,9 @@ Go to the capcast directory and do the following:
 4. `npm install -g grunt-cli`
 5. `bower install`
 6. `grunt serve`
+
 if grunt command not found, then try: 
+
 1. `export PATH="/usr/local/share/npm/bin:$PATH"` then try
 2. `npm install grunt --save-dev`
 3. `grunt wiredep`
