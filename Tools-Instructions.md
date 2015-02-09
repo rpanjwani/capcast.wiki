@@ -1,10 +1,11 @@
 #### getting the front-end running:
 1. install nodejs
 2. `npm install -g yo`
-3. `npm install -g generator-webapp`
-4. `npm install -g bower`
-5. `npm install -g grunt-cli`
-4. go to the app directory and type `grunt serve`
+3. `npm install -g bower`
+4. `npm install -g grunt-cli`
+5. `npm install --save-dev grunt-wiredep
+6. `grunt wiredep`
+7. go to the app directory and type `grunt serve`
 
 
 #### Using Websockets for signalling (using websocket-over-nodejs library):
