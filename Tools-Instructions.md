@@ -1,5 +1,6 @@
 #### getting the front-end running:
 Go to the capcast directory and do the following:
+
 1. install nodejs
 2. `npm install -g yo`
 3. `npm install -g bower`
