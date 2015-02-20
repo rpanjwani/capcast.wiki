@@ -1,9 +1,7 @@
 ### 2/20/2015 - TURN server (which also inherently provides STUN functionality).
 We have access to a SAVI cloud vm, so we tried setting up a few open-source TURN servers:
 1. Tried [reTurn](http://www.resiprocate.org/ReTurn_Overview): Had installation was fine, but could not connect to it even locally as it kept dropping the connection.
-
 2. Tried [rfc5766](http://code.google.com/p/rfc5766-turn-server/), but it was too complicated to setup. Maybe later...
-
 3. Trying [restund](http://www.creytiv.com/restund.html) now...
 
 ### 2/8/2015 - Basic Front-end & Back-end (local)
