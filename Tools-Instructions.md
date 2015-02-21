@@ -1,7 +1,7 @@
 #### getting the front-end running:
 
 1. install [nodejs](http://nodejs.org/download/)
-1. Go to the capcast directory and do the following:
+1. Go to the capcast directory and do the following (you should NOT sudo):
 1. `npm install -g yo`
 1. `npm install -g bower`
 1. `npm install -g grunt-cli`
