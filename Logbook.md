@@ -1,3 +1,8 @@
+##### 2/20/2015 - Distributed signalling servers
+We decided to spin up a few Amazon VMs to host our signalling server. The signalling server keeps track of meeting rooms that are currently active and allows peers to join them. After the initial handshake, the peers just take over and communicate using Web-RTC.
+
+We had 3 different servers (vms) and modified our client side code to be more fault tolerant by using the servers as fallback.  We tested this by bringing down one server after another and it seems to work for now.
+
 ##### 2/20/2015 - TURN server (which also inherently provides STUN functionality).
 We have access to a SAVI cloud vm, so we tried setting up a few open-source TURN servers:
 
@@ -6,6 +11,8 @@ We have access to a SAVI cloud vm, so we tried setting up a few open-source TURN
 1. Tried [rfc5766](http://code.google.com/p/rfc5766-turn-server/), but it was too complicated to setup. Maybe later...
 
 1. Trying [restund](http://www.creytiv.com/restund.html) now, which involves manually making and installing the old school ways!
+
+We couldn't make any progress with the TURN server at this point. So we've decided to switch to something else.
 
 ##### 2/8/2015 - Basic Front-end & Back-end (local)
 We created a basic front-end for our site. We also got a signalling server running locally using socket.io. Right now we can locally video conference by using the signalling server to do the initial handshake and then use web-rtc to take over after that.
