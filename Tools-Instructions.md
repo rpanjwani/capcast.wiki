@@ -8,6 +8,8 @@
 1. `bower install`
 1. `grunt serve`
 
+You should now see your browser automatically load http://localhost:9000, which should display our meeting app.
+
 if grunt command not found, then try: 
 
 1. `export PATH="/usr/local/share/npm/bin:$PATH"` then try
