@@ -2,10 +2,10 @@
 
 1. install [nodejs](http://nodejs.org/download/) (please don't use homebrew on mac for this).
 1. Go to the capcast directory and do the following:
+1. `sudo npm install`
 1. `sudo npm install -g yo`
 1. `sudo npm install -g bower`
 1. `sudo npm install -g grunt`
-1. `
 1. `bower install`
 1. `grunt serve`
 
