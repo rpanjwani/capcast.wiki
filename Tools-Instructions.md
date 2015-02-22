@@ -4,9 +4,6 @@
 `sudo yum install nodejs npm --enablerepo=epel` works really well for aws ec2 instances.
 1. Go to the capcast directory and do the following:
 1. `sudo npm install`
-1. `sudo npm install -g yo`
-1. `sudo npm install -g bower`
-1. `sudo npm install -g grunt`
 1. `bower install`
 1. `grunt serve`
 
