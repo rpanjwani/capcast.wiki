@@ -5,6 +5,7 @@
 1. `git clone https://github.com/rpanjwani/capcast.git`
 1. Go to the capcast directory and do the following:
 1. `sudo npm install`
+1. `sudo npm install -g yo bower grunt`
 1. `bower install`
 1. `grunt serve`
 
