@@ -2,7 +2,7 @@
 
 1. install [nodejs](http://nodejs.org/download/) (please don't use homebrew on mac for this).
 `sudo yum install nodejs npm --enablerepo=epel` works really well for aws ec2 instances.
-1. `git clone https://github.com/rpanjwani/capcast.git
+1. `git clone https://github.com/rpanjwani/capcast.git`
 1. Go to the capcast directory and do the following:
 1. `sudo npm install`
 1. `bower install`
