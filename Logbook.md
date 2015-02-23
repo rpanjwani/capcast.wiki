@@ -1,3 +1,8 @@
+##### 2/22/2015 - Investigated Captioning
+We've figured out how to convert speech to text using webkit recognition in Chrome. It took us quite a while to investigate how to send that text over to our peers. We will continue to investigate. 
+
+In the mean time, we are making sure that our front-end install instructions work perfectly. We've had some dependency issues when trying on different machines.
+
 ##### 2/20/2015 - Distributed signalling servers
 We decided to spin up a few Amazon VMs to host our signalling server. The signalling server keeps track of meeting rooms that are currently active and allows peers to join them. After the initial handshake, the peers just take over and communicate using Web-RTC.
 
