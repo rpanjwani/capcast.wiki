@@ -11,6 +11,8 @@
 
 You should now see your browser automatically load http://localhost:9000, which should display our meeting app.
 
+Dear TAs, we will have amazon VMs running for our signalling servers, so you don't need to run the signalling server on your machine. The front-end code will reflect this and connect to our signalling servers. 
+
 #### Using Websockets for signalling (using websocket-over-nodejs library):
 1. Install Nodejs
 1. `npm install websocket-over-nodejs`
