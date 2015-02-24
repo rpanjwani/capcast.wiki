@@ -1,3 +1,12 @@
+##### 2/23/2015 - Project 1 Deadline (Distributed Computing)
+We were rushing today to get the captioning going till the very end. We finally got something going. It's not as performant as we were hoping. There are huge delays between translations, and it doesn't catch everything (no matter how loudly and clearly you speak). 
+
+Another issue we had was using the Grunt/Yo/Bower tools for developing our front-end. We tried the front-end install instructions on Macbook, Windows machine, Amazon VM, and an Ubuntu VM. We kept having errors in installing some of the packages. Wasted a lot of time on that, but hopefully they should work
+
+Then there's git. One of our teammates was improving the UI look and feel and he was accidentally working off an old branch. So in the end, we weren't able to merge his changes into the master branch because git doesn't seem to think there are any changes!  But we also can't pull request because github can't auto-merge due to conflicts...
+
+Good news is that we were able to get the fallback signalling servers going, and we were able to get the translations and audio/video going. It's just not very polished.
+
 ##### 2/22/2015 - Investigated Captioning
 We've figured out how to convert speech to text using webkit recognition in Chrome. It took us quite a while to investigate how to send that text over to our peers. We will continue to investigate. 
 
