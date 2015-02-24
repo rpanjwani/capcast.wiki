@@ -8,7 +8,7 @@
 1. `sudo npm install -g yo bower grunt`
 1. `bower install`
 1. `grunt serve`
- - if the above command gives an error, try `npm install -g grunt-cli`
+ - if the above command gives an error, try `sudo npm install -g grunt-cli`
  - `grunt serve` again.
 
 You should now see your browser automatically load http://localhost:9000, which should display our meeting app.
