@@ -1,3 +1,8 @@
+#### 2/26/2015 - Web-RTC Security Flaw
+https://torrentfreak.com/huge-security-flaw-leaks-vpn-users-real-ip-addresses-150130/
+
+"VPN users are facing a massive security flaw as websites can easily see their home IP-addresses through WebRTC. The vulnerability is limited to supporting browsers such as Firefox and Chrome, and appears to affect Windows users only. Luckily the security hole is relatively easy to fix."
+
 ##### 2/23/2015 - Project 1 Deadline (Distributed Computing)
 We were rushing today to get the captioning going till the very end. We finally got something going. It's not as performant as we were hoping. There are huge delays between translations, and it doesn't catch everything (no matter how loudly and clearly you speak). 
 
