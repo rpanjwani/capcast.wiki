@@ -1,3 +1,6 @@
+##### 3/4/2015 - Turn Server
+We finally have a basic credential-less turn server (rfc-5766) working on AWS. It took us a while to install and understand the configuration of it. Next we will figure out putting in credentials and run some performance tests on it. We will then see if we can put in some load balancing.
+
 ##### 2/26/2015 - Web-RTC Security Flaw
 https://torrentfreak.com/huge-security-flaw-leaks-vpn-users-real-ip-addresses-150130/
 
