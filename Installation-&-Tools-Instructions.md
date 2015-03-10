@@ -16,7 +16,7 @@ You should now see your browser automatically load http://localhost:9000, which 
 Dear TAs, we will have amazon VMs running for our signalling servers, so you don't need to run the signalling server on your machine. The front-end code will reflect this and connect to our signalling servers. 
 
 #### Using Websockets for signalling (using websocket-over-nodejs library):
-1. Install Nodejs
+1. Install Nodejs (`sudo yum install nodejs npm --enablerepo=epel` works really well for aws ec2 instances.)
 1. `npm install websocket-over-nodejs`
 1. `npm install node-static`
 1. `node node_modules/websocket-over-nodejs/signaler.js`
