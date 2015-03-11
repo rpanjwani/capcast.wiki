@@ -1,3 +1,19 @@
+##### 3/11/2015 - Load Balancing
+We have tried out the aws elastic load balancer. We haven't been able to figure out how to make sure that a client connects to a specific server behind the load balancer. Specifically for the following scenario:
+
+1. Client A starts a room on server A and sends a link to client B.
+2. Client B follows the link but is directed to server B by the load balancer.
+
+We haven't really been able to find out how to configure the load balancer to accomplish this yet.
+
+##### 3/11/2015 - Fault Tolerant Signalling
+Our signalling is fault tolerant! We had been struggling with this for a while. This allows us to have fallback signalling servers which handle two scenarios very gracefully:
+
+1. Client A wants to start a meeting but is unable to contact the signalling server. In this case, client A will try and cycle through the available signalling servers till it can connect to one.
+1. Client A has started a meeting room on Server A and is waiting for client B to join. Server A crashed. In this case, Client A will detect that server A crashed and will cycle through available signalling servers till it can connect to one.
+
+This still leaves the scenario where client A has started the room and while client B is joining, the server crashes. We probably won't tackle this right now and leave it to the clients to start a new room.
+
 ##### 3/4/2015 - Turn Server
 We finally have a basic credential-less turn server (rfc-5766) working on AWS. It took us a while to install and understand the configuration of it. Next we will figure out putting in credentials and run some performance tests on it. We will then see if we can put in some load balancing.
 
