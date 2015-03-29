@@ -19,5 +19,7 @@ Dear TAs, we will have amazon VMs running for our signalling servers, so you don
 1. Install Nodejs (`sudo yum install nodejs npm --enablerepo=epel` works really well for aws ec2 instances.)
 1. `npm install websocket-over-nodejs`
 1. `npm install node-static`
+1. `npm install request-promise`
+1. overwrite the signaler.js with the one under capcast/signalingserver/signaler
 1. `node node_modules/websocket-over-nodejs/signaler.js`
 1. check http://localhost:12034/
