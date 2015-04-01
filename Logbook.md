@@ -1,3 +1,15 @@
+#### 3/31/2015 - Elastic Load Balancer
+It has been a while since we updated our log. We finally got the load balancer working thanks to a suggestion from Cliff and Eric from Abebooks/Amazon. They suggested we retrieve the ip of the server that the load balancer first points us to, and then send that ip directly to our participant so that he can join our room. 
+
+#### 3/31/2015 - Link creation
+Also now we immediately create a hash for a room and provide a private link that contains the server-ip and room name that the client can send to the participants.
+
+#### 3/31/2015 - Speech Recognition issues
+We have been running into issues with the webspeech recognition. It stops working after a while. We think it's because it's vying for microphone control along with our app. We have put a workaround in place that checks the recognition status every 5 seconds and restarts it if it detects it isn't working.
+
+#### 3/31/2015 - Packet analysis
+We have been trying to analyze web-speech and web-RTC packets to verify the protocols that they use using Wireshark. Also we have been generating Flac files to hit the google web-speech server and try and collect some data around it. We have been doing this on our home network. The plan is to use the same files and run the tests on UVic network and compare the trip times, rates, etc. to see if there's throttling in place at UVic which can account for the speech recognition misbehaviour during our previous demo.
+
 ##### 3/11/2015 - Load Balancing
 We have tried out the aws elastic load balancer. We haven't been able to figure out how to make sure that a client connects to a specific server behind the load balancer. Specifically for the following scenario:
 
