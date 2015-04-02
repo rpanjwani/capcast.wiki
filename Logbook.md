@@ -1,3 +1,6 @@
+#### 3/31/2015 - We are live!
+Go [here](http://54.149.63.219) to watch the magic happen!
+
 #### 3/31/2015 - Elastic Load Balancer
 It has been a while since we updated our log. We finally got the load balancer working thanks to a suggestion from Cliff and Eric from Abebooks/Amazon. They suggested we retrieve the ip of the server that the load balancer first points us to, and then send that ip directly to our participant so that he can join our room. 
 
