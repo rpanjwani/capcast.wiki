@@ -1,5 +1,5 @@
 #### 4/4/2015 - We won?!
-Apparently we won the "community awards". This was just an exhibit of a combination of two courses taught by our professor. We were one of the two winners out of around 35 projects.
+Apparently we won the "community award". This was just an exhibit of a combination of two courses taught by our professor. We were one of the two winners out of around 35 projects.
 
 #### 3/31/2015 - We are live!
 Go [here](http://54.149.63.219) to watch the magic happen!
