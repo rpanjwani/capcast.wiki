@@ -14,7 +14,7 @@ Below are the major components and their descriptions:
 - **STUN Server** helps with NAT traversal when establishing connection between Clients.
 - **TURN Server** is a fallback server to relay communication between clients when STUN server fails to establish a peer-to-peer connection between the clients. 
 
-# Creating a Room
+## Creating a Room
 This section describes the connection flow between the initiating client and a signalling server and how a room is created on a signalling server. Please refer to the figure below to get an overview of the flow.
 
 ![](https://5503d3ed6c97a670b41452db6c13cca6a67d598f.googledrive.com/secure/AAyT6L_5JOjV6ExHK13ndgcGP8SNXxBqRPpf-BNTnQ1sejj2Q0dpGxzcwfr8bp9ZuNOg1J-SwP_6Oi5uglQkKk4MzAC2mD4JyOs_lqi4erbp_IjnQGzV-utfDoaPbkEOi5t1h1RMd6oHzdOHx6nzSyka-B1Rn0Y_NxYIDkyY4uJQpbr4ukv6VfO0rbRb47SVzBb5fgZmUUvCaPBNTdFKDZCPtAgq8lyqUuPg0fZ9F3kUw67wdl9vdYSwzBawSom7VWGHY4EHWxu2v8T4n5hbNXYGR7Swd_7ieQaztKovMZrGGse-NBv8FARBxV9_xVk19ePk_zwGGa5682Os4YaqftsDHow000PhCqF2Davh_Sj1KCD-zR-j_utYmPX0QJ_t1hraa2rnNdTDZHckrBmdnKZ5LVJ5OXVFhNcldwBC4yc3hdWGA2II5gfC60YfJG5LI1gzBUg3hcpiWQatzr699jvEuH25YYceSrDR7tvWbRhtXngrS2CR7UQ59nmvGV2KZkNRvobOJ_Tf0KoZQw74sJ0txu-S4SPTvg==/host/0B-jgUmZjdef_Sk45Q3VFNERDNkU/architecture2.jpg)
