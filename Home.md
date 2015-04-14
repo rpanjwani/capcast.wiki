@@ -4,7 +4,7 @@ Please look at the menu to the right to explore our pages on tools and instructi
 
 Who we are:
 
-Riz Panjwani
-Harsh Dawar
-Sumit Kadyan
-Khushboo Gandhi
+- Riz Panjwani
+- Harsh Dawar
+- Sumit Kadyan
+- Khushboo Gandhi
